@@ -1,0 +1,51 @@
+body{
+    background-color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    text-align: center;
+
+}
+
+header{
+    background-color: olivedrap;
+    padding: 20 px;
+
+    font-size: 30px;
+}
+
+nav{
+    background-color: lightblue;
+    padding: 10px;
+    font-size: 20px;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+section{
+    background-color: lightyellow;
+    padding: 20px;
+    margin: 20px;
+    font-size: 18px;
+}
+
+button{
+    background-color: lightcoral;
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+    color: rgb(15, 93, 209);
+    border: none;
+    cursor: pointer;
+    margin: 40px;
+}
+
+@media(max-width: 768px){
+    nav{
+        display: flex;
+        flex-direction: column;
+    }
+}
